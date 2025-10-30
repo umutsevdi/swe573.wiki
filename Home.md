@@ -5,6 +5,4 @@ This is the home wiki page of the SWE 573 Project.
 - [Requirements Elicitation](./2.-Requirements-Elicitation)
 - [User Stories](./3.-User-Stories)
 - [Software Requirements Specification (SRS)](./4.-Software-Requirements-Specification-(SRS))
-
-## Weekly Assignments
--  [Week 1](./Week-1)
+- [Week-1.md](./Week-1)
